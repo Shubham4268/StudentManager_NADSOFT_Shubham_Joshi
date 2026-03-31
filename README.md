@@ -166,6 +166,8 @@ You can test the backend APIs independently using:
 * Thunder Client
 * cURL
 
+> The Postman collection is available in the `backend` folder as `StudentManager.postman_collection.json` for quick API testing.
+
 ---
 
 ## 📈 Future Improvements
